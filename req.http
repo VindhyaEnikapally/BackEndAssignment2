@@ -1,0 +1,74 @@
+//read all users
+GET http://localhost:4000/user-api/users
+
+### read user by object id
+GET http://localhost:4000/user-api/users/697dbb2b84284391861f2260
+
+###
+//create user
+POST http://localhost:4000/user-api/users
+Content-Type: application/json
+
+{
+    "username":"vinnu",
+    "password":"vindhu",
+    "age":19
+}
+
+###update user
+PUT http://localhost:4000/user-api/users/697dc05287c0ef5538f745d7
+Content-Type: application/json
+
+{
+    "username":"vinnu",
+    "password":"vindhu",
+    "age":20
+}
+
+
+### delete user by objectId
+DELETE http://localhost:4000/user-api/users/697dbce887f2956b7f2b325a
+
+
+//product API
+
+//read all products
+###
+GET http://localhost:4000/prod-api/products 
+
+### read product by pid
+GET http://localhost:4000/prod-api/products/
+
+###
+POST http://localhost:4000/prod-api/products 
+Content-Type: application/json
+
+{
+    "pid":1234,
+    "productName": "oven",
+    "price":800
+}
+
+###
+POST http://localhost:4000/prod-api/products 
+Content-Type: application/json
+
+{
+    "pid":5678,
+    "productName": "fridge",
+    "price":400
+}
+
+
+###update product
+PUT http://localhost:4000/prod-api/products/697dcf5f94ab612f2c6f8507
+Content-Type: application/json
+
+{
+    "pid":1234,
+    "productName":"oven",
+    "price":900
+}
+
+### delete user by objectId
+DELETE http://localhost:4000/prod-api/products/697dd1307b4c494ce0f78e4d
